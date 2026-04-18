@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Frontend dependencies and build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/src/*.js
+frontend/src/**/*.js
+frontend/tsconfig.app.tsbuildinfo
+
+# Backend build outputs
+backend/target/
+
+# Logs
+*.log

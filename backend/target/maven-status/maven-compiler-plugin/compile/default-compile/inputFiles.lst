@@ -1,7 +1,0 @@
-/Users/harry64/Desktop/软件工程2403吴皓睿/5.大二下学期/web开发/customer-management-app/backend/src/main/java/com/harry/webcustomer/WebCustomerApplication.java
-/Users/harry64/Desktop/软件工程2403吴皓睿/5.大二下学期/web开发/customer-management-app/backend/src/main/java/com/harry/webcustomer/config/DataInitializer.java
-/Users/harry64/Desktop/软件工程2403吴皓睿/5.大二下学期/web开发/customer-management-app/backend/src/main/java/com/harry/webcustomer/controller/CustomerController.java
-/Users/harry64/Desktop/软件工程2403吴皓睿/5.大二下学期/web开发/customer-management-app/backend/src/main/java/com/harry/webcustomer/dto/CustomerRequest.java
-/Users/harry64/Desktop/软件工程2403吴皓睿/5.大二下学期/web开发/customer-management-app/backend/src/main/java/com/harry/webcustomer/entity/Customer.java
-/Users/harry64/Desktop/软件工程2403吴皓睿/5.大二下学期/web开发/customer-management-app/backend/src/main/java/com/harry/webcustomer/repository/CustomerRepository.java
-/Users/harry64/Desktop/软件工程2403吴皓睿/5.大二下学期/web开发/customer-management-app/backend/src/main/java/com/harry/webcustomer/service/CustomerService.java
